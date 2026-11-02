@@ -1,5 +1,7 @@
-from src.student_testing.service import calculate_score
+from student_testing.service import calculate_score
 def test_score_at_threshold():
     assert calculate_score(0, 10) == 0.0
 def test_score_above_threshold():
-    assert calculate_score(4, 10) == 40.0
+    assert calculate_score(10, 10) == 100.0
+def test_score_above_threshold1():
+    assert calculate_score(3, 10) == 30.0

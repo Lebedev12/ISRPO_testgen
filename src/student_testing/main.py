@@ -1,4 +1,4 @@
-from student_testing.service import calculate_score
+from service import calculate_score
 def main():
     correct_answers = 4
     total_questions = 5
