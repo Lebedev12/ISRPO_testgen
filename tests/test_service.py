@@ -8,3 +8,6 @@ def test_score_above_threshold1():
 
 def test_score_above_threshold2():
     assert  calculate_score(5, 10) == 50.0
+
+def test_score_above_threshold3():
+    assert calculate_score(0, 1) == 0
