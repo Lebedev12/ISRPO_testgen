@@ -1,4 +1,4 @@
-from .service import calculate_score
+from .scoring import calculate_score
 
 def main():
     correct_answers = 4
